@@ -18,7 +18,7 @@ const SignupUserComplete: FC = () => {
     setStep((prev) => (prev > 1 ? ((prev - 1) as Step) : prev));
   };
 
-  const renderStep = (): JSX.Element => {
+  const renderStep = (): React.JSX.Element => {
     switch (step) {
       case 1:
         return <OrganizationPage nextStep={nextStep} />;

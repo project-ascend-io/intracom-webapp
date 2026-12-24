@@ -1,5 +1,6 @@
 'use client';
 import { openContributeModal } from '@/components/ContributeModal';
+import Link from 'next/link';
 
 const CtaSection = () => {
   return (
@@ -20,9 +21,9 @@ const CtaSection = () => {
         <span>
           <p>
             Are you looking for talent?{' '}
-            <a href='/#contributors' className='ml-2 font-bold text-success'>
+            <Link href='/#contributors' className='ml-2 font-bold text-success'>
               See Contributors
-            </a>
+            </Link>
           </p>
         </span>
       </div>

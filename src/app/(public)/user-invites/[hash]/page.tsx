@@ -7,6 +7,7 @@ import InviteResponse from '@/components/invite-response';
 import { useInvite } from '@/hooks/use-invites';
 import SignupForm from '@/components/signup-form';
 import LoadingIndicator from '@/components/loading-indicator';
+import Link from 'next/link';
 const API_URL = process.env.NEXT_PUBLIC_API_URL as string;
 
 const ViewUserInvitePage = () => {
@@ -30,7 +31,7 @@ const ViewUserInvitePage = () => {
                           invitation?</p> */}
           </div>
           <div className='mx-auto w-80 text-center'>
-            <a href='/'>Click here to go home</a>
+            <Link href='/'>Click here to go home</Link>
           </div>
         </div>
       </>

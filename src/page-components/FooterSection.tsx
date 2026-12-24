@@ -54,15 +54,15 @@ const FooterSection = () => {
         </nav>
         <nav className='text-white'>
           <FooterLabel>Project</FooterLabel>
-          <a href='/' className='link-hover link'>
+          <Link href='/' className='link-hover link'>
             About
-          </a>
-          <a href='/#community' className='link-hover link'>
+          </Link>
+          <Link href='/#community' className='link-hover link'>
             Community
-          </a>
-          <a href='/#contributors' className='link-hover link'>
+          </Link>
+          <Link href='/#contributors' className='link-hover link'>
             Contributors
-          </a>
+          </Link>
           <a className='link-hover link'>Press kit</a>
         </nav>
         <nav className='text-white'>
