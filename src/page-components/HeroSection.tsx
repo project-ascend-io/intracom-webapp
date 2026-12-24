@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import reaction_image from '@/assets/intracom-reaction.png';
 import { openContributeModal } from '@/components/ContributeModal';
+import Link from 'next/link';
 
 const HeroSection = () => {
   return (
@@ -26,12 +27,12 @@ const HeroSection = () => {
                 <br />
                 <span>
                   Are you looking for talent?{' '}
-                  <a
+                  <Link
                     className='text-primay-900 ml-2 font-bold'
                     href='/#contributors'
                   >
                     See Contributors
-                  </a>
+                  </Link>
                 </span>
               </div>
             </div>

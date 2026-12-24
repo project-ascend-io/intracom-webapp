@@ -4,6 +4,7 @@ import { checkSession, logout } from '@/services/auth';
 import { useAuth } from '@/context/auth';
 import { redirect } from 'next/navigation';
 import { AuthUserType } from '@/types/auth';
+import Link from 'next/link';
 
 type Props = {
   children: ReactNode;
@@ -44,9 +45,9 @@ export default function AuthLayout({ children }: Props) {
     <div className='w-full'>
       <div className='w-full border-b-2 border-solid'>
         <div className='container navbar md:mx-auto'>
-          <a href='/' className='btn btn-ghost text-xl'>
+          <Link href='/' className='btn btn-ghost text-xl'>
             Intracom
-          </a>
+          </Link>
           <button onClick={logOut} className='ml-auto'>
             Logout
           </button>

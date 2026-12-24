@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth';
 import { logout } from '@/services/auth';
 import { AuthUserType } from '@/types/auth';
+import Link from 'next/link';
 
 const Navigation = () => {
   const { user, setUser } = useAuth();
@@ -87,10 +88,10 @@ const Navigation = () => {
     <>
       <div className='lg:container-lg container-xl navbar m-auto py-4'>
         <div className='flex-1'>
-          <a href='/' className='btn btn-ghost text-xl text-white'>
+          <Link href='/' className='btn btn-ghost text-xl text-white'>
             <Image className='mr-2' src={horizontal_logo} alt='Intracom' />
             <span className='hidden lg:block'>Intracom</span>
-          </a>
+          </Link>
         </div>
         <div className='hidden md:block md:flex-none'>
           <ul className='menu menu-horizontal items-center px-1'>
@@ -127,16 +128,16 @@ const Navigation = () => {
               className='menu dropdown-content menu-sm z-[1] mt-3 w-52 rounded-box bg-base-100 p-2 shadow'
             >
               <li>
-                <a href='/'>Home</a>
+                <Link href='/'>Home</Link>
               </li>
               <li>
                 <a href='/about'>About</a>
               </li>
               <li>
-                <a href='/#community'>Community</a>
+                <Link href='/#community'>Community</Link>
               </li>
               <li>
-                <a href='/#contributors'>Contributor</a>
+                <Link href='/#contributors'>Contributor</Link>
               </li>
               {isLoggedIn ? mobileAuthButtons : mobileUnauthButtons}
             </ul>
